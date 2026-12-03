@@ -14,12 +14,12 @@ Die 2×2-Kachel zeigt den Gesamtzustand und das wichtigste Problem. Auf größer
 
 | Kachelfeld | Home-Assistant-Entität |
 | --- | --- |
-| Internet, Proxmox, NAS, Paperless | Jeweils der **Konnektivitäts-Binärsensor** des Kuma-Monitors (`binary_sensor.*`, `on` = erreichbar). Nicht den LXC-Status oder die Antwortzeit wählen. |
+| Internet, Proxmox, NAS, Paperless | Jeweils der **Statussensor** des Kuma-Monitors (`sensor.*_status`, `up` = erreichbar). Ein Konnektivitäts-Binärsensor mit `on` / `off` geht ebenfalls. Nicht den LXC-Status oder die Antwortzeit wählen. |
 | USV | NUT-**Statusdaten** deiner USV. Verwendet die Kürzel `OL`, `OB` und `LB`. Nicht den ausgeschriebenen NUT-Status wählen. |
 | USV-Akku / USV-Restlaufzeit | Optional die NUT-Sensoren für Akkustand und Restlaufzeit. Restlaufzeit in Sekunden, Minuten oder Stunden. |
 | Kuma-Zeitstempel | Optional. Unix-Sekunden der letzten **erfolgreichen Kuma-Abfrage**. Leer lassen, bis eine solche Quelle eingerichtet ist. |
 
-**Grün:** Alle gewählten Prüfungen sind OK. **Gelb:** Paperless ist offline oder die USV läuft auf Akku. **Rot:** Internet, Proxmox oder NAS ist offline, NUT meldet niedrigen Akkustand, oder die USV läuft auf Akku und hat weniger als fünf Minuten Restlaufzeit. **Grau:** Gewählte Prüfdaten fehlen, sofern keine andere Prüfung eine aktive Warnung oder Störung meldet.
+**Grün:** Alle gewählten Prüfungen sind OK. **Gelb:** Paperless ist offline oder die USV läuft auf Akku. **Rot:** Internet, Proxmox oder NAS ist offline, NUT meldet niedrigen Akkustand, oder die USV läuft auf Akku und hat weniger als fünf Minuten Restlaufzeit. **Grau:** Gewählte Prüfdaten fehlen, oder Kuma meldet `pending` bzw. `maintenance`. Eine Warnung oder Störung eines anderen Monitors bleibt sichtbar.
 
 ## Vorschau
 

@@ -3,6 +3,13 @@
 using namespace esphome::homelab_ampel::model;
 int main() {
   assert(service("on", true).level == Level::OK);
+  assert(service("up", true).level == Level::OK);
+  assert(service("down", true).level == Level::CRITICAL);
+  assert(service("down", false).level == Level::WARNING);
+  assert(service("pending", true).level == Level::UNKNOWN);
+  assert(service("maintenance", true).level == Level::UNKNOWN);
+  assert(service("up", true, false).level == Level::UNKNOWN);
+  assert(service("12.3", true).level == Level::UNKNOWN);
   assert(service("off", false).level == Level::WARNING);
   assert(service("off", true).level == Level::CRITICAL);
   assert(service("unavailable", true).level == Level::UNKNOWN);

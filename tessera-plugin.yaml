@@ -1,5 +1,5 @@
 id: homelab_ampel
-version: 0.1.0
+version: 0.1.1
 api: "0.15"
 icon: traffic-light
 maintainer: Jabbada-x
@@ -16,10 +16,10 @@ tiles:
     memory: 3072
     example: example
     options:
-      - {id: internet, kind: entity, domains: [binary_sensor], label: internet}
-      - {id: proxmox, kind: entity, domains: [binary_sensor], label: proxmox}
-      - {id: nas, kind: entity, domains: [binary_sensor], label: nas}
-      - {id: paperless, kind: entity, domains: [binary_sensor], label: paperless}
+      - {id: internet, kind: entity, domains: [sensor, binary_sensor], label: internet, hint: kuma_status_hint}
+      - {id: proxmox, kind: entity, domains: [sensor, binary_sensor], label: proxmox, hint: kuma_status_hint}
+      - {id: nas, kind: entity, domains: [sensor, binary_sensor], label: nas, hint: kuma_status_hint}
+      - {id: paperless, kind: entity, domains: [sensor, binary_sensor], label: paperless, hint: kuma_status_hint}
       - {id: ups, kind: entity, domains: [sensor], label: ups}
       - {id: charge, kind: entity, domains: [sensor], label: charge}
       - {id: runtime, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: runtime}

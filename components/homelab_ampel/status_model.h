@@ -24,8 +24,8 @@ inline bool recent(unsigned now, double stamp) {
 
 inline Status service(std::string_view raw, bool critical, bool fresh = true) {
   if (!fresh) return {Level::UNKNOWN, State::NO_DATA};
-  if (raw == "on") return {Level::OK, State::ONLINE};
-  if (raw == "off") return {critical ? Level::CRITICAL : Level::WARNING, State::OFFLINE};
+  if (raw == "on" || raw == "up") return {Level::OK, State::ONLINE};
+  if (raw == "off" || raw == "down") return {critical ? Level::CRITICAL : Level::WARNING, State::OFFLINE};
   return {Level::UNKNOWN, State::NO_DATA};
 }
 

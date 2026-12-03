@@ -15,7 +15,8 @@
     "charge": "USV-Akku (%)",
     "runtime": "USV-Restlaufzeit",
     "heartbeat": "Kuma-Zeitstempel",
-    "heartbeat_hint": "Optional: Unix-Zeitstempel (Sekunden) der letzten erfolgreichen Kuma-Abfrage."
+    "heartbeat_hint": "Optional: Unix-Zeitstempel (Sekunden) der letzten erfolgreichen Kuma-Abfrage.",
+    "kuma_status_hint": "Statussensor des Monitors (up/down) oder Konnektivitäts-Binärsensor auswählen."
   },
   "screen": {
     "internet": "Internet",

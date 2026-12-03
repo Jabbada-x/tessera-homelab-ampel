@@ -1,4 +1,8 @@
-# Validation for 0.1.0
+# Validation for 0.1.1
+
+- Tested native Kuma states `up`, `down`, `pending`, and `maintenance` in the C++ model, with the original binary states retained.
+
+## Previous simulator test (0.1.0)
 
 - C++ model tests: connectivity input, warning/critical classification, stale heartbeat, NUT status codes, unit conversion and severity ordering.
 - Official Tessera catalog checker: passed.

@@ -15,7 +15,8 @@
     "charge": "UPS battery (%)",
     "runtime": "UPS runtime",
     "heartbeat": "Kuma heartbeat",
-    "heartbeat_hint": "Optional: Unix timestamp (in seconds) of the last successful Kuma check."
+    "heartbeat_hint": "Optional: Unix timestamp (in seconds) of the last successful Kuma check.",
+    "kuma_status_hint": "Select the monitor’s Status sensor (up/down), or a connectivity binary sensor."
   },
   "screen": {
     "internet": "Internet",

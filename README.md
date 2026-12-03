@@ -12,7 +12,7 @@ Display selected Home Assistant Uptime Kuma and NUT entities. A 2×2 tile shows 
 
 1. Extract the `homelab_ampel` folder into Home Assistant's `/config/tessera-plugins/`. The final path is `/config/tessera-plugins/homelab_ampel/tessera-plugin.yaml`.
 2. In Tessera, choose a screen and add **Homelab status** under Plugins (local plugins have the **Test** label). Build and install the firmware. Then add the **Homelab status** tile under Layout.
-3. Pick one or more monitor or UPS status entities. Only selected checks affect the overall result. For Uptime Kuma, select each monitor's connectivity **binary sensor**, not the container status or latency sensor. Use NUT's raw **Status data** sensor (`OL`, `OB`, `LB`), not its friendly status description.
+3. Pick one or more monitor or UPS status entities. Only selected checks affect the overall result. For the official Uptime Kuma integration, choose each monitor's **Status** sensor (`sensor.*`, `up`/`down`), not its container status or latency. A connectivity binary sensor (`on`/`off`) is also supported. `pending` and `maintenance` are neutral, not healthy. Use NUT's raw **Status data** sensor (`OL`, `OB`, `LB`), not its friendly status description.
 
 Internet, Proxmox and NAS offline are critical. Paperless offline and UPS on battery are warnings. NUT low battery or less than 300 seconds left **while on battery** is critical. Unknown or unavailable states are gray unless another check has an active warning or fault. Optional UPS charge and runtime supplement the raw status.
 
