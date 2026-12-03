@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "app": {
+    "name": "Homelab status",
+    "summary": "A read-only status light for your services and UPS.",
+    "tile_name": "Homelab status",
+    "example": "! Warning",
+    "internet": "Internet",
+    "proxmox": "Proxmox",
+    "nas": "NAS",
+    "paperless": "Paperless",
+    "ups": "UPS",
+    "charge": "UPS battery (%)",
+    "runtime": "UPS runtime",
+    "heartbeat": "Kuma heartbeat",
+    "heartbeat_hint": "Optional: Unix timestamp (in seconds) of the last successful Kuma check."
+  },
+  "screen": {
+    "internet": "Internet",
+    "proxmox": "Proxmox",
+    "nas": "NAS",
+    "paperless": "Paperless",
+    "ups": "UPS",
+    "heading": "HomeLab",
+    "all_ok": "All OK",
+    "unknown": "No data",
+    "warning": "Warning",
+    "critical": "Critical",
+    "setup": "Select sensors",
+    "faults": "issues",
+    "online": "online",
+    "offline": "offline",
+    "no_data": "no data",
+    "line": "on mains",
+    "battery": "on battery",
+    "low": "low battery",
+    "check": "Kuma:"
+  }
+}

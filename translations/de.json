@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "app": {
+    "name": "Homelab-Ampel",
+    "summary": "Zeigt den Zustand deiner Dienste und USV an.",
+    "tile_name": "Homelab-Ampel",
+    "example": "! Achtung",
+    "internet": "Internet",
+    "proxmox": "Proxmox",
+    "nas": "NAS",
+    "paperless": "Paperless",
+    "ups": "USV",
+    "charge": "USV-Akku (%)",
+    "runtime": "USV-Restlaufzeit",
+    "heartbeat": "Kuma-Zeitstempel",
+    "heartbeat_hint": "Optional: Unix-Zeitstempel (Sekunden) der letzten erfolgreichen Kuma-Abfrage."
+  },
+  "screen": {
+    "internet": "Internet",
+    "proxmox": "Proxmox",
+    "nas": "NAS",
+    "paperless": "Paperless",
+    "ups": "USV",
+    "heading": "HOMELAB",
+    "all_ok": "Alles OK",
+    "unknown": "Keine Daten",
+    "warning": "Achtung",
+    "critical": "Kritisch",
+    "setup": "Sensoren wählen",
+    "faults": "Störungen",
+    "online": "online",
+    "offline": "offline",
+    "no_data": "keine Daten",
+    "line": "am Netz",
+    "battery": "auf Akku",
+    "low": "Akku knapp",
+    "check": "Kuma:"
+  }
+}

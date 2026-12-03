@@ -1,0 +1,26 @@
+id: homelab_ampel
+version: 0.1.0
+api: "0.15"
+icon: traffic-light
+maintainer: Jabbada-x
+license: MIT
+stage: beta
+topics: [home]
+attributes: [ai-developed]
+boards: any
+flash_kb: 20
+tiles:
+  - id: status
+    name: tile_name
+    sizes: {min: 2x2, max: 4x4, full: true}
+    memory: 3072
+    example: example
+    options:
+      - {id: internet, kind: entity, domains: [binary_sensor], label: internet}
+      - {id: proxmox, kind: entity, domains: [binary_sensor], label: proxmox}
+      - {id: nas, kind: entity, domains: [binary_sensor], label: nas}
+      - {id: paperless, kind: entity, domains: [binary_sensor], label: paperless}
+      - {id: ups, kind: entity, domains: [sensor], label: ups}
+      - {id: charge, kind: entity, domains: [sensor], label: charge}
+      - {id: runtime, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: runtime}
+      - {id: heartbeat, kind: entity, domains: [sensor], label: heartbeat, hint: heartbeat_hint}

@@ -1,0 +1,45 @@
+tiles:
+  - tile: status
+    name: Paperless offline
+    options:
+      internet: binary_sensor.internet
+      proxmox: binary_sensor.proxmox
+      nas: binary_sensor.nas
+      paperless: binary_sensor.paperless
+      ups: sensor.ups
+      charge: sensor.charge
+      runtime: sensor.runtime
+    sizes: [2x2, 3x2, 3x3, full]
+  - tile: status
+    name: UPS critical
+    options:
+      nas: binary_sensor.nas
+      paperless: binary_sensor.paperless
+      ups: sensor.ups_battery
+      runtime: sensor.runtime
+    sizes: [2x2]
+  - tile: status
+    name: All OK
+    options:
+      internet: binary_sensor.internet
+      ups: sensor.ups
+      charge: sensor.charge
+    sizes: [2x2]
+  - tile: status
+    name: Data unavailable
+    options:
+      internet: binary_sensor.unavailable
+    sizes: [2x2]
+  - tile: status
+    name: Unconfigured
+    sizes: [2x2]
+states:
+  binary_sensor.internet: {state: 'on'}
+  binary_sensor.proxmox: {state: 'on'}
+  binary_sensor.nas: {state: 'on'}
+  binary_sensor.paperless: {state: 'off'}
+  binary_sensor.unavailable: {state: unavailable}
+  sensor.ups: {state: 'OL CHRG'}
+  sensor.ups_battery: {state: OB}
+  sensor.charge: {state: '100'}
+  sensor.runtime: {state: '255', attributes: {unit_of_measurement: s}}
